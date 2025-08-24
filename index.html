@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Love Chemical Reactions of Heartbreak</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #d63031;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #e17055;
+            margin-bottom: 30px;
+        }
+
+        .reactions-grid {
+            display: grid;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .reaction-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+
+        .reaction-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #0984e3;
+            margin-bottom: 10px;
+        }
+
+        .reaction-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #2d3436;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .reaction-description {
+            line-height: 1.6;
+            color: #636e72;
+        }
+
+        .speaking-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #00b894;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .speaking-indicator.active {
+            opacity: 1;
+            animation: pulse 1s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        .summary-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .summary-section:hover {
+            transform: translateY(-3px);
+        }
+
+        .summary-title {
+            font-size: 1.5rem;
+            color: #d63031;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #636e72;
+            font-size: 0.9rem;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .reaction-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💔 10 Love Chemical Reactions of Heartbreak</h1>
+            <p class="subtitle">Click any reaction to hear the AI voice explain how to heal faster!</p>
+        </header>
+
+        <main class="reactions-grid">
+            <!-- Reaction 1 -->
+            <div class="reaction-card" data-reaction="1">
+                <div class="reaction-number">1️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-flask"></i>
+                    Denial Decomposition
+                </div>
+                <div class="reaction-description">
+                    When you refuse to accept reality, your brain undergoes a chemical breakdown. Acknowledging the truth allows serotonin levels to stabilize.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 2 -->
+            <div class="reaction-card" data-reaction="2">
+                <div class="reaction-number">2️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-fire"></i>
+                    Anger Combustion
+                </div>
+                <div class="reaction-description">
+                    Your cortisol spikes during anger episodes. Channel this energy into physical activity instead of destructive behavior.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 3 -->
+            <div class="reaction-card" data-reaction="3">
+                <div class="reaction-number">3️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-tint"></i>
+                    Bargaining Condensation
+                </div>
+                <div class="reaction-description">
+                    This phase creates mental fog as dopamine plummets. Make concrete plans instead of hypothetical scenarios.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 4 -->
+            <div class="reaction-card" data-reaction="4">
+                <div class="reaction-number">4️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-moon"></i>
+                    Depression Crystallization
+                </div>
+                <div class="reaction-description">
+                    Serotonin crystallizes into sadness. Break the cycle by exposing yourself to sunlight and endorphin-boosting activities.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 5 -->
+            <div class="reaction-card" data-reaction="5">
+                <div class="reaction-number">5️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-sun"></i>
+                    Acceptance Oxidation
+                </div>
+                <div class="reaction-description">
+                    As you let go, neural pathways oxidize and reorganize. This creates space for new connections and growth opportunities.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 6 -->
+            <div class="reaction-card" data-reaction="6">
+                <div class="reaction-number">6️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-seedling"></i>
+                    Self-Love Synthesis
+                </div>
+                <div class="reaction-description">
+                    Oxytocin production increases as you nurture yourself. This creates a feedback loop of positive reinforcement.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 7 -->
+            <div class="reaction-card" data-reaction="7">
+                <div class="reaction-number">7️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-brain"></i>
+                    Neural Pathway Rewiring
+                </div>
+                <div class="reaction-description">
+                    Dopamine receptors reconfigure over time. Replace negative thought patterns with empowering mantras.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 8 -->
+            <div class="reaction-card" data-reaction="8">
+                <div class="reaction-number">8️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-heartbeat"></i>
+                    Emotional Equilibrium Restoration
+                </div>
+                <div class="reaction-description">
+                    Cortisol and adrenaline balance out naturally. Practice mindfulness to accelerate this homeostatic process.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 9 -->
+            <div class="reaction-card" data-reaction="9">
+                <div class="reaction-number">9️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-puzzle-piece"></i>
+                    Identity Reconstruction
+                </div>
+                <div class="reaction-description">
+                    As you redefine yourself post-breakup, neurotransmitters adapt. Embrace this transformation as alchemy for personal growth.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+
+            <!-- Reaction 10 -->
+            <div class="reaction-card" data-reaction="10">
+                <div class="reaction-number">🔟</div>
+                <div class="reaction-title">
+                    <i class="fas fa-star"></i>
+                    Future Potential Activation
+                </div>
+                <div class="reaction-description">
+                    Endorphins surge when you focus on possibilities. This catalyzes the formation of new romantic and platonic bonds.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+        </main>
+
+        <section class="summary-section" id="summary">
+            <div class="summary-title">
+                <i class="fas fa-scroll"></i>
+                💡 Healing Summary: The Science of Moving On
+            </div>
+            <div class="reaction-description">
+                Heartbreak triggers complex neurochemical processes similar to withdrawal symptoms. By understanding these reactions, you can actively participate in your recovery. Remember: every emotion has a purpose, and healing follows natural laws of chemistry and biology. Be patient with yourself as your internal ecosystem rebalances!
+            </div>
+        </section>
+
+        <footer>
+            <p>Created with ❤️ | Click any card to hear the explanation</p>
+        </footer>
+    </div>
+
+    <script>
+        // Speech synthesis setup
+        const synth = window.speechSynthesis;
+        
+        // Reaction descriptions with AI voice text
+        const reactionTexts = {
+            1: "Denial Decomposition: When you refuse to accept reality, your brain undergoes a chemical breakdown. Acknowledging the truth allows serotonin levels to stabilize.",
+            2: "Anger Combustion: Your cortisol spikes during anger episodes. Channel this energy into physical activity instead of destructive behavior.",
+            3: "Bargaining Condensation: This phase creates mental fog as dopamine plummets. Make concrete plans instead of hypothetical scenarios.",
+            4: "Depression Crystallization: Serotonin crystallizes into sadness. Break the cycle by exposing yourself to sunlight and endorphin-boosting activities.",
+            5: "Acceptance Oxidation: As you let go, neural pathways oxidize and reorganize. This creates space for new connections and growth opportunities.",
+            6: "Self-Love Synthesis: Oxytocin production increases as you nurture yourself. This creates a feedback loop of positive reinforcement.",
+            7: "Neural Pathway Rewiring: Dopamine receptors reconfigure over time. Replace negative thought patterns with empowering mantras.",
+            8: "Emotional Equilibrium Restoration: Cortisol and adrenaline balance out naturally. Practice mindfulness to accelerate this homeostatic process.",
+            9: "Identity Reconstruction: As you redefine yourself post-breakup, neurotransmitters adapt. Embrace this transformation as alchemy for personal growth.",
+            10: "Future Potential Activation: Endorphins surge when you focus on possibilities. This catalyzes the formation of new romantic and platonic bonds."
+        };
+
+        // Summary text
+        const summaryText = "Healing Summary: The Science of Moving On. Heartbreak triggers complex neurochemical processes similar to withdrawal symptoms. By understanding these reactions, you can actively participate in your recovery. Remember: every emotion has a purpose, and healing follows natural laws of chemistry and biology. Be patient with yourself as your internal ecosystem rebalances!";
+
+        // Function to speak text
+        function speak(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Set voice (try to find a good one)
+            const voices = synth.getVoices();
+            const femaleVoice = voices.find(v => v.name.includes('Female') || v.name.includes('Google UK English Female'));
+            if (femaleVoice) {
+                utterance.voice = femaleVoice;
+            }
+            
+            synth.speak(utterance);
+        }
+
+        // Add click event listeners to reaction cards
+        document.querySelectorAll('.reaction-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const reactionNumber = card.dataset.reaction;
+                const indicator = card.querySelector('.speaking-indicator');
+                
+                // Show speaking indicator
+                indicator.classList.add('active');
+                
+                // Speak the reaction text
+                speak(reactionTexts[reactionNumber]);
+                
+                // Hide indicator after speech ends
+                setTimeout(() => {
+                    indicator.classList.remove('active');
+                }, 3000);
+            });
+        });
+
+        // Add click event listener to summary
+        document.getElementById('summary').addEventListener('click', () => {
+            speak(summaryText);
+        });
+
+        // Initialize voices (some browsers require this)
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = () => {
+                // Voices are loaded now
+            };
+        }
+    </script>
+</body>
+</html>
